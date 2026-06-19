@@ -1,0 +1,23 @@
+{
+  "name": "playwrightmcp",
+  "version": "1.0.0",
+  "description": "test",
+  "keywords": [
+    "PTC"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "PlaywriteTest"
+  },
+  "license": "ISC",
+  "author": "chithrashree",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@types/node": "^25.9.3"
+  }
+}
